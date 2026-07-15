@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <use-feature android:name="android.hardware.type.watch" android:required="true" />
+    <uses-feature android:name="android.hardware.type.watch" android:required="true" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <application
         android:label="wear_app"
